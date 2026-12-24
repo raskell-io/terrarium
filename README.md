@@ -1,10 +1,10 @@
 <div align="center">
 
-<h1 align="center">
-  <img src="assets/img/terrarium-icon.png" alt="terrarium icon" width="96" />
-  <br>
-  Terrarium
-</h1>
+<p align="center">
+  <a href="https://terrarium.raskell.io">
+    <img src=".github/assets/banner.png" alt="Terrarium, a society simulation: Watch small societies grow from simple rules." width="100%">
+  </a>
+</p>
 
 <p align="center">
   <em>A societal simulation engine where LLM-powered agents form emergent civilizations.</em><br>
